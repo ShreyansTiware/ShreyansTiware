@@ -1,10 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="870" viewBox="0 0 1120 870" role="img" aria-labelledby="title desc">
 <title id="title">Shreyansh Tiwari — terminal profile</title>
 <desc id="desc">ASCII character portrait alongside personal information and AI/ML skills. Text equivalents are included in the README.</desc>
+<style>
+  .portrait { animation: breathe 5s ease-in-out infinite; }
+  .portrait text { animation: shimmer 7s ease-in-out infinite; }
+  .portrait text:nth-child(3n) { animation-delay: -2.3s; }
+  .portrait text:nth-child(3n + 1) { animation-delay: -4.6s; }
+  @keyframes breathe {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes shimmer {
+    0%, 65%, 100% { opacity: 1; }
+    80% { fill: #008575; opacity: .85; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .portrait, .portrait text { animation: none; }
+  }
+</style>
 <rect width="1120" height="870" rx="20" fill="#f6f8fa"/>
 <g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="17">
 <text x="32" y="40" fill="#69798b">$ neofetch --profile</text>
 <path d="M32 59 H1088" stroke="#69798b" opacity=".3"/>
+<g class="portrait">
 <text x="28" y="102.0" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">           . .                              </text>
 <text x="28" y="115.4" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">          :-=:                              </text>
 <text x="28" y="128.8" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">     .- ++@@%=+=.                           </text>
@@ -58,6 +76,7 @@
 <text x="28" y="772.0" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                                .=.-:=.     </text>
 <text x="28" y="785.4" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                               .-===+=      </text>
 <text x="28" y="798.8" font-size="12" fill="#476d72" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                               .+=++-       </text>
+</g>
 <text x="380" y="104" fill="#006b60" font-size="23" font-weight="bold">ShreyansTiware@github</text>
 <text x="380" y="132" fill="#69798b">--------------------</text>
 <text x="380" y="169" fill="#006b60">Name</text><text x="431.5" y="169" fill="#69798b">.............</text>
