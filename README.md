@@ -39,7 +39,11 @@ I speak Hindi and English, and use Windows 11 with VS Code.
 ## GitHub stats
 
 <!-- STATS:START -->
-Stats will appear after the first successful workflow run. No numbers have been filled in manually.
+| Public repos | Stars received | Commit contributions (past year) | Followers |
+| ---: | ---: | ---: | ---: |
+| 3 | 5 | 14 | 2 |
+
+Updated 2026-12-23 UTC. Commit window 2025-12-21 to 2026-12-23.
 <!-- STATS:END -->
 
 Repositories and stars cover owned public repositories, including forks. Followers are public. Commits means GitHub's counted commit contributions over the preceding year, not all lifetime commits. The workflow refreshes these figures daily.
