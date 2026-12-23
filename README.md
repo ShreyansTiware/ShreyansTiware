@@ -1,9 +1,11 @@
 # Hi, I'm Shreyansh Tiwari
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg">
-  <img src="assets/terminal-light.svg" width="1120" alt="ShreyansTiware@github — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Windows 11 and VS Code. Seeking an AI/ML internship. Full profile and skills below.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark-animated.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light-animated.gif">
+  <img src="assets/terminal-light-animated.gif" width="1120" alt="ShreyansTiware@github — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Windows 11 and VS Code. Seeking an AI/ML internship. Full profile and skills below.">
 </picture>
 
 ## About me
