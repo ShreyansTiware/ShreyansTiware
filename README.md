@@ -5,14 +5,14 @@
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark-animated.gif">
   <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light-animated.gif">
-  <img src="assets/terminal-light-animated.gif" width="1120" alt="shreyanstiware@gmail.com — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Windows 11 and VS Code. Expertise in AI/ML, Data Science and GenAI. Full profile and skills below.">
+  <img src="assets/terminal-light-animated.gif" width="1120" alt="shreyanstiware@gmail.com — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Expertise in AI/ML, Data Science and GenAI. Full profile and skills below.">
 </picture>
 
 ## About me
 
 I'm Shreyansh Tiwari, a second-semester student at Alliance University in Bengaluru.
 My skills span AI/ML, Data Science and GenAI, including data preprocessing, machine learning, deep learning and RAG.
-I speak Hindi and English, and use Windows 11 with VS Code.
+I speak Hindi and English.
 
 [Email me](mailto:shreyanstiware@gmail.com) · [GitHub](https://github.com/ShreyansTiware)
 
