@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="870" viewBox="0 0 1120 870" role="img" aria-labelledby="title desc">
+<title id="title">Shreyansh Tiwari — terminal profile</title>
+<desc id="desc">ASCII character portrait alongside personal information and AI/ML skills. Text equivalents are included in the README.</desc>
+<style>
+  .portrait { animation: breathe 5s ease-in-out infinite; }
+  .portrait text { animation: shimmer 7s ease-in-out infinite; }
+  .portrait text:nth-child(3n) { animation-delay: -2.3s; }
+  .portrait text:nth-child(3n + 1) { animation-delay: -4.6s; }
+  @keyframes breathe {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  @keyframes shimmer {
+    0%, 65%, 100% { opacity: 1; }
+    80% { fill: #b6ffe5; opacity: .85; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .portrait, .portrait text { animation: none; }
+  }
+</style>
+<rect width="1120" height="870" rx="20" fill="#0d1117"/>
+<g font-family="DejaVu Sans Mono, Consolas, monospace" font-size="17">
+<text x="32" y="40" fill="#6e8199">$ neofetch --profile</text>
+<path d="M32 59 H1088" stroke="#6e8199" opacity=".3"/>
+<g class="portrait">
+<text x="28" y="102.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">           . .                              </text>
+<text x="28" y="115.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">          :-=:                              </text>
+<text x="28" y="128.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">     .- ++@@%=+=.                           </text>
+<text x="28" y="142.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    -%=#@@@@@@@%*+==-:                      </text>
+<text x="28" y="155.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">   -@@@@@@@@@@@@@@%=:                       </text>
+<text x="28" y="169.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> ::@@@@@@%%%@@@@@@#=:                       </text>
+<text x="28" y="182.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> +*@@@@@@%%@@@@@@@@@@#=                     </text>
+<text x="28" y="195.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">.%@@@@@@@%#%@@@@@@@%-..                     </text>
+<text x="28" y="209.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">.@@@@@@@%%@@@@@@@@@@=                       </text>
+<text x="28" y="222.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> *@@@@@%*=#@@@@@@@@@@#:                     </text>
+<text x="28" y="236.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">:%@@@@##%%@@@@@@@@@@#=.                     </text>
+<text x="28" y="249.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">+@@@%#%#%@@@@@@@@@@@*:                      </text>
+<text x="28" y="262.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">=%%%%%@@**%@**@@@@@@+-:.                    </text>
+<text x="28" y="276.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">:@@@%*%%%=-+- #@@%*-==.                     </text>
+<text x="28" y="289.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> #%@@**-:-::  =%*#-.--                      </text>
+<text x="28" y="303.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> -:@@#--      =+:=.-==.       ..            </text>
+<text x="28" y="316.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">   =-%-=-.    =: .:==-:.       ..           </text>
+<text x="28" y="329.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">     :#==::  -=   =====:  :   . ..          </text>
+<text x="28" y="343.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">      :.:-- :+=. .=--==-  -    . .          </text>
+<text x="28" y="356.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">        ---:.=+-::=-=---. =      . .        </text>
+<text x="28" y="370.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">     -:.=-..:==:.-=-==-=: =..    -: .       </text>
+<text x="28" y="383.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    :-:--:.===-=:=--=+-==:=:     :-  .      </text>
+<text x="28" y="396.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    =:::=.==*+=+*+---=*=+==:      -. .      </text>
+<text x="28" y="410.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">   :+--=- *+#*++*#*+--=+=*=       :-. .     </text>
+<text x="28" y="423.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    =+=+++##*++*#%%#*+--=++       .-:  .    </text>
+<text x="28" y="437.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">   :++++**##****##%%@%*+==**. .   .:-.  .   </text>
+<text x="28" y="450.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">  -*+++***#****###%@@@%##*+#* :   .:--  ..  </text>
+<text x="28" y="463.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">  +#******####%@@%#%@@@@%%### -.   :==.  .  </text>
+<text x="28" y="477.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> .***#####%@@@@@@@@@%%%@@%%@@:::   .==:. .  </text>
+<text x="28" y="490.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> :#%#%%%@@@%@@@@@@@@@@@@@@%%@%-:    :+:.... </text>
+<text x="28" y="504.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs"> :#@@@@@@@@%@@@@@@@@@@@@@@@@%@%:     =::... </text>
+<text x="28" y="517.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">  +@@@@@@@@@@@@@@@@@%@@@@@@@@@@:     :=::.. </text>
+<text x="28" y="530.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">   *@@@@@@@@@@@@@@@@@%%@@@@@@@@      .#+-:..</text>
+<text x="28" y="544.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    #@@@@@@@@@@@@@@@@@@%%@@@@@@+     .%#*-:.</text>
+<text x="28" y="557.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">    :@@@@@@@@@@@@@@@@@@@%%%%@@@@     .%%#*::</text>
+<text x="28" y="571.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">     =@@@@@@@@@@@@@@@@@@@@%%#@@@.     #%#*=:</text>
+<text x="28" y="584.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">      =@@@@@@@@@@@@@@@@@@@@@%%@@:     #%%#*=</text>
+<text x="28" y="597.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">       :#@@@@@@@@@@@@@@@@@@@@@%@-     *%%#*+</text>
+<text x="28" y="611.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">         =%@@@@@@@@@@@@@@@@@@@@@=     *%%#*+</text>
+<text x="28" y="624.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">           -%@@@@@@@@@@@@@@@@@@@=     +%%#*=</text>
+<text x="28" y="638.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">            .*@@@@@@@@@@@@@@@@@@+     +@%#*=</text>
+<text x="28" y="651.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">              -@@@@@@@@@@@@@@@@@#=-==+#@%##-</text>
+<text x="28" y="664.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">               *@@@@@@@@@@@@@@@@@@::-#@@@#+ </text>
+<text x="28" y="678.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                -%@@@@@@@@@@@@@@@@- .#@@@+  </text>
+<text x="28" y="691.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                 +@@@@@@@@@@@@@@@@-  *@*:   </text>
+<text x="28" y="705.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                 %@@@@@@@@@@@@@@@@:  +*     </text>
+<text x="28" y="718.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                .@@@@@@@@@@@@@@@@*   :      </text>
+<text x="28" y="731.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">               .:#*==+*+****+++*#    -      </text>
+<text x="28" y="745.2" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">            .-===========+=+++++: .  -      </text>
+<text x="28" y="758.6" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">            --==----:-----------.:-  :.     </text>
+<text x="28" y="772.0" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                                .=.-:=.     </text>
+<text x="28" y="785.4" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                               .-===+=      </text>
+<text x="28" y="798.8" font-size="12" fill="#9ebbbd" xml:space="preserve" textLength="317" lengthAdjust="spacingAndGlyphs">                               .+=++-       </text>
+</g>
+<text x="380" y="104" fill="#7ee7c5" font-size="23" font-weight="bold">shreyanstiware@gmail.com</text>
+<text x="380" y="132" fill="#6e8199">--------------------</text>
+<text x="380" y="169" fill="#7ee7c5">Name</text><text x="431.5" y="169" fill="#6e8199">.............</text>
+<text x="580" y="169" fill="#d9e2f0">Shreyansh Tiwari</text>
+<text x="380" y="194" fill="#7ee7c5">College</text><text x="462.4" y="194" fill="#6e8199">..........</text>
+<text x="580" y="194" fill="#d9e2f0">Alliance University</text>
+<text x="380" y="219" fill="#7ee7c5">Semester</text><text x="472.7" y="219" fill="#6e8199">.........</text>
+<text x="580" y="219" fill="#d9e2f0">2nd semester</text>
+<text x="380" y="244" fill="#7ee7c5">Location</text><text x="472.7" y="244" fill="#6e8199">.........</text>
+<text x="580" y="244" fill="#d9e2f0">Bengaluru</text>
+<text x="380" y="294" fill="#7ee7c5">Expertise</text><text x="483" y="294" fill="#6e8199">........</text>
+<text x="580" y="294" fill="#d9e2f0">AI/ML, Data Science, GenAI</text>
+<text x="380" y="319" fill="#7ee7c5">Spoken</text><text x="452.1" y="319" fill="#6e8199">...........</text>
+<text x="580" y="319" fill="#d9e2f0">Hindi, English</text>
+<text x="380" y="344" fill="#7ee7c5">Interests</text><text x="483.0" y="344" fill="#6e8199">........</text>
+<text x="580" y="344" fill="#d9e2f0">AI/ML, Data Science</text>
+<text x="380" y="369" fill="#7ee7c5">Email</text><text x="441.8" y="369" fill="#6e8199">............</text>
+<text x="580" y="369" fill="#d9e2f0">shreyanstiware@gmail.com</text>
+<text x="380" y="394" fill="#7ee7c5">GitHub</text><text x="452.1" y="394" fill="#6e8199">...........</text>
+<text x="580" y="394" fill="#d9e2f0">ShreyansTiware</text>
+<text x="380" y="444" fill="#7ee7c5">Languages</text><text x="483.0" y="444" fill="#6e8199">........</text>
+<text x="580" y="444" fill="#d9e2f0">Python, SQL</text>
+<text x="380" y="469" fill="#7ee7c5">Data</text><text x="431.5" y="469" fill="#6e8199">.............</text>
+<text x="580" y="469" fill="#d9e2f0">Preprocessing, visualisation,</text>
+<text x="580" y="494" fill="#d9e2f0">statistics, probability</text>
+<text x="380" y="519" fill="#7ee7c5">ML</text><text x="410.9" y="519" fill="#6e8199">...............</text>
+<text x="580" y="519" fill="#d9e2f0">Regression, logistic regression,</text>
+<text x="580" y="544" fill="#d9e2f0">classification, SVM,</text>
+<text x="580" y="569" fill="#d9e2f0">decision trees, K-means clustering,</text>
+<text x="580" y="594" fill="#d9e2f0">association, reinforcement learning,</text>
+<text x="580" y="619" fill="#d9e2f0">precision / recall / F1,</text>
+<text x="580" y="644" fill="#d9e2f0">bias / variance</text>
+<text x="380" y="669" fill="#7ee7c5">Deep learning</text><text x="524.2" y="669" fill="#6e8199">....</text>
+<text x="580" y="669" fill="#d9e2f0">Perceptron, FNN, CNN, RNN,</text>
+<text x="580" y="694" fill="#d9e2f0">Transformers, GANs, TensorFlow</text>
+<text x="380" y="719" fill="#7ee7c5">GenAI</text><text x="441.8" y="719" fill="#6e8199">............</text>
+<text x="580" y="719" fill="#d9e2f0">LLMs, NLP, RAG, OpenAI APIs</text>
+<text x="380" y="744" fill="#7ee7c5">Tools</text><text x="441.8" y="744" fill="#6e8199">............</text>
+<text x="580" y="744" fill="#d9e2f0">Flask, Git, GitHub, Docker,</text>
+<text x="580" y="769" fill="#d9e2f0">Kubernetes</text>
+<text x="380" y="824" fill="#6e8199" font-size="14">learning / building / exploring</text>
+</g></svg>

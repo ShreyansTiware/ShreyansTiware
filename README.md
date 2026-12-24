@@ -1,11 +1,11 @@
 # Hi, I'm Shreyansh Tiwari
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark-animated.gif">
-  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light-animated.gif">
-  <img src="assets/terminal-light-animated.gif" width="1120" alt="shreyanstiware@gmail.com — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Expertise in AI/ML, Data Science and GenAI. Full profile and skills below.">
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/terminal-dark-static-v2.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/terminal-light-static-v2.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark-scan-v2.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light-scan-v2.gif">
+  <img src="assets/terminal-light-scan-v2.gif" width="1120" alt="shreyanstiware@gmail.com — Shreyansh Tiwari, Alliance University, second semester, Bengaluru. Expertise in AI/ML, Data Science and GenAI. Full profile and skills below.">
 </picture>
 
 ## About me
